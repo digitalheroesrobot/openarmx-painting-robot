@@ -3657,8 +3657,8 @@ class ProductViewer(QWidget):
             "world_frame": "WORLD_XYZ",
             "world_axis_definition": {
                 "origin": "CONTROL_STATION_WORLD_ORIGIN",
-                "X": "BOX_WIDTH_CENTERLINE / OPERATOR_RIGHT",
-                "Y": "CONVEYOR_TRAVEL_DIRECTION / INTO_WORKCELL",
+                "X": "CONVEYOR_TRAVEL_DIRECTION",
+                "Y": "LATERAL_AXIS",
                 "Z": "VERTICALLY_DOWN",
             },
             "hook_length_source_units": self.hook_length_source_units,
