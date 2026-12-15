@@ -3656,7 +3656,7 @@ class ProductViewer(QWidget):
         return {
             "world_frame": "WORLD_XYZ",
             "world_axis_definition": {
-                "origin": "WORK_CELL_BOX_GEOMETRIC_CENTER",
+                "origin": "CONTROL_STATION_WORLD_ORIGIN",
                 "X": "BOX_WIDTH_CENTERLINE / OPERATOR_RIGHT",
                 "Y": "CONVEYOR_TRAVEL_DIRECTION / INTO_WORKCELL",
                 "Z": "VERTICALLY_DOWN",
